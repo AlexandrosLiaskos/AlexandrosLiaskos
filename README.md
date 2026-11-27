@@ -97,7 +97,7 @@ Currently pursuing an **MSc in Geographic Information Systems** at NKUA. Publish
 
 | Website | Description | Visits |
 |---------|-------------|:------:|
-| [**Hellenic Geographical Society (HGS)**](https://hellenic-geographical-society.com/) | Official website of the Society, developed and maintained · [Source](https://github.com/HGS-web/HGS) | – |
+| [**Hellenic Geographical Society (HGS)**](https://hellenic-geographical-society.com/) | Official website of the Society, developed and maintained · [Source](https://github.com/HGS-web/HGS) | ![visits](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhellenic-geographical-society.com%2Fapi%2Fpage-visits&query=%24.pageviews&label=&style=flat&color=555) |
 | [**13th International Conference of the HGS**](https://hellenic-geographical-society.com/en/conference2026) | Conference website, developed and maintained as Webmaster and member of the Organizing Committee · [Source](https://github.com/HGS-web/HGS) | – |
 | [**5th International IAG DENUCHANGE Workshop**](https://uoa-gr.github.io/denuchange/) | Website of the 5th International Workshop of the IAG DENUCHANGE Working Group, Naxos, 2026 · [Source](https://github.com/uoa-gr/denuchange) | ![visits](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fevelpidou.nkua.cloud%2Fapi%2Fvisits%2Fsummary&query=%24.sites%5B%27denuchange%27%5D.visits&label=&style=flat&color=555) |
 | [**Prof. Niki Evelpidou**](https://evelpidou.nkua.cloud/evelpidou/) | Website presenting her research, teaching and public engagement, designed and developed | ![visits](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fevelpidou.nkua.cloud%2Fapi%2Fvisits%2Fsummary&query=%24.sites%5B%27evelpidou%27%5D.visits&label=&style=flat&color=555) |
